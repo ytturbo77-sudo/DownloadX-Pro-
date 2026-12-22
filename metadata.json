@@ -1,0 +1,6 @@
+{
+  "name": "DownloadX Pro",
+  "description": "High-precision universal Android download manager with segmented HTTP Range resume, built-in browser, offline PDF library, and media player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

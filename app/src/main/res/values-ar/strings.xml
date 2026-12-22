@@ -1,0 +1,201 @@
+<resources>
+    <string name="app_name">DownloadX Pro</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_media">الوسائط</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common Actions -->
+    <string name="action_download">تنزيل</string>
+    <string name="action_paste_url">لصق الرابط</string>
+    <string name="action_import_links">استيراد روابط</string>
+    <string name="action_open_files">فتح الملفات</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_restart">إعادة التنزيل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_open">فتح</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_details">التفاصيل</string>
+    <string name="action_export">تصدير</string>
+    <string name="action_verify">تحقق</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_pause_all">إيقاف الكل</string>
+    <string name="action_resume_all">استئناف الكل</string>
+    <string name="action_cancel_all">إلغاء الكل</string>
+    <string name="action_retry_failed">إعادة الفاشلة</string>
+    <string name="action_clear_completed">مسح المكتملة</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_add_folder">مجلد جديد</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_refresh">تحديث</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">محرك التنزيل فائق الدقة</string>
+    <string name="home_url_hint">https://example.com/file.pdf</string>
+    <string name="home_url_label">رابط التنزيل المباشر</string>
+    <string name="home_live_speed">السرعة الحالية</string>
+    <string name="home_available_storage">المساحة المتاحة</string>
+    <string name="home_total_downloaded">تم تنزيله</string>
+    <string name="home_total_tasks">الإجمالي</string>
+    <string name="home_active_tasks">نشط</string>
+    <string name="home_completed_tasks">مكتمل</string>
+    <string name="home_failed_tasks">فاشل</string>
+    <string name="home_recent_downloads">أحدث التنزيلات</string>
+    <string name="home_empty_title">جاهز للتنزيل السريع والآمن</string>
+    <string name="home_empty_body">الصق رابط HTTP أو HTTPS مباشر أعلاه، أو استورد قائمة روابط، أو تصفح الملفات عبر المتصفح المدمج.</string>
+    <string name="home_batch_title">استيراد روابط التنزيل</string>
+    <string name="home_batch_hint">الصق رابطاً واحداً في كل سطر…</string>
+    <string name="home_duplicate_detected">هذا الرابط موجود مسبقاً في التنزيلات.</string>
+    <string name="home_invalid_url">أدخل رابط HTTP أو HTTPS صالحاً.</string>
+    <string name="home_private_ip_blocked">يتم حظر العناوين الخاصة والمحلية لأسباب أمنية.</string>
+    <string name="home_download_queued">تمت إضافة التنزيل للقائمة</string>
+    <string name="home_clipboard_empty">لا يوجد رابط صالح في الحافظة</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">التنزيلات</string>
+    <string name="downloads_search_hint">بحث في التنزيلات…</string>
+    <string name="downloads_filter_all">الكل</string>
+    <string name="downloads_filter_active">نشط</string>
+    <string name="downloads_filter_queued">في الانتظار</string>
+    <string name="downloads_filter_paused">متوقف</string>
+    <string name="downloads_filter_completed">مكتمل</string>
+    <string name="downloads_filter_failed">فاشل</string>
+    <string name="downloads_sort_date">التاريخ</string>
+    <string name="downloads_sort_name">الاسم</string>
+    <string name="downloads_sort_size">الحجم</string>
+    <string name="downloads_sort_status">الحالة</string>
+    <string name="downloads_sort_type">النوع</string>
+    <string name="downloads_empty_title">لا توجد تنزيلات مطابقة</string>
+    <string name="downloads_empty_body">ابدأ تنزيلاً من الرئيسية أو المتصفح لمتابعة التقدم والتحقق من سلامة الملفات هنا.</string>
+    <string name="downloads_global_progress">التقدم الكلي</string>
+    <string name="downloads_apk_warning_title">تحذير أمني: ملف APK</string>
+    <string name="downloads_apk_warning_body">قد تقوم ملفات APK بتثبيت تطبيقات على جهازك. افتح الملفات من مصادر موثوقة فقط. لا يثبّت DownloadX Pro أي ملف APK تلقائياً.</string>
+    <string name="downloads_delete_confirm_title">حذف التنزيل</string>
+    <string name="downloads_delete_confirm_body">هل تريد إزالة هذا العنصر من السجل؟ يمكنك أيضاً حذف الملف من التخزين.</string>
+    <string name="downloads_delete_with_file">حذف الملف المحلي أيضاً</string>
+    <string name="downloads_priority">الأولوية</string>
+    <string name="downloads_priority_high">عالية</string>
+    <string name="downloads_priority_normal">عادية</string>
+    <string name="downloads_priority_low">منخفضة</string>
+    <string name="downloads_range_supported">يدعم الاستئناف الجزئي</string>
+    <string name="downloads_range_single">تدفق واحد</string>
+    <string name="downloads_checksum">بصمة SHA-256</string>
+    <string name="downloads_source">المصدر</string>
+    <string name="downloads_destination">الوجهة</string>
+    <string name="downloads_signature_verified">تم التحقق من التوقيع</string>
+    <string name="downloads_signature_mismatch">تحذير في التوقيع</string>
+    <string name="downloads_file_missing">الملف المحلي غير موجود</string>
+    <string name="downloads_move_up">رفع الأولوية</string>
+    <string name="downloads_move_down">خفض الأولوية</string>
+
+    <!-- Statuses -->
+    <string name="status_queued">في الانتظار</string>
+    <string name="status_connecting">جارٍ الاتصال</string>
+    <string name="status_downloading">جارٍ التنزيل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_verifying">جارٍ التحقق</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_failed">فشل</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="status_waiting_wifi">بانتظار الواي فاي</string>
+
+    <!-- Categories -->
+    <string name="cat_all">الكل</string>
+    <string name="cat_pdf">كتب PDF</string>
+    <string name="cat_documents">المستندات</string>
+    <string name="cat_videos">الفيديو</string>
+    <string name="cat_music">الصوتيات</string>
+    <string name="cat_images">الصور</string>
+    <string name="cat_archives">الأرشيفات</string>
+    <string name="cat_apps">التطبيقات</string>
+    <string name="cat_other">أخرى</string>
+
+    <!-- Browser -->
+    <string name="browser_title">المتصفح</string>
+    <string name="browser_url_hint">ابحث أو أدخل عنوان موقع…</string>
+    <string name="browser_bookmarks">الإشارات</string>
+    <string name="browser_tabs">التبويبات</string>
+    <string name="browser_new_tab">تبويب جديد</string>
+    <string name="browser_add_bookmark">إضافة إشارة</string>
+    <string name="browser_download_detected">تم اكتشاف رابط قابل للتنزيل</string>
+    <string name="browser_open_external">فتح في متصفح خارجي</string>
+    <string name="browser_tls_error">تم حظر الاتصال: شهادة TLS غير صالحة</string>
+    <string name="browser_no_bookmarks">لا توجد إشارات مرجعية بعد.</string>
+    <string name="browser_download_link">تنزيل الرابط</string>
+    <string name="browser_download_image">تنزيل الصورة</string>
+    <string name="browser_home">الصفحة الرئيسية</string>
+
+    <!-- Media -->
+    <string name="media_title">الوسائط</string>
+    <string name="media_videos">الفيديو</string>
+    <string name="media_audio">الصوت</string>
+    <string name="media_images">الصور</string>
+    <string name="media_empty_title">لا توجد وسائط منزّلة بعد</string>
+    <string name="media_empty_body">ستظهر ملفات الفيديو والصوت والصور المنزّلة هنا للتشغيل بدون إنترنت.</string>
+    <string name="media_now_playing">قيد التشغيل</string>
+    <string name="media_stop">إيقاف</string>
+
+    <!-- PDF Library -->
+    <string name="library_title">مكتبة PDF</string>
+    <string name="library_search_hint">بحث في كتب PDF…</string>
+    <string name="library_all_folders">كل ملفات PDF</string>
+    <string name="library_empty_title">مكتبة PDF فارغة حالياً</string>
+    <string name="library_empty_body">يتم اكتشاف ملفات PDF المنزّلة ومعاينتها وتنظيمها في مجلدات تلقائياً.</string>
+    <string name="library_pages">صفحة</string>
+    <string name="library_folder_name">اسم المجلد</string>
+    <string name="library_move_to_folder">تعيين مجلد</string>
+    <string name="library_storage_report">تقرير التخزين</string>
+    <string name="library_duplicates">فحص التكرارات</string>
+    <string name="library_no_duplicates">لا توجد ملفات مكررة</string>
+    <string name="library_integrity_ok">تم التحقق من سلامة الملفات</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_theme">السمة</string>
+    <string name="settings_theme_amoled">داكن AMOLED</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_accent_crimson">اللون القرمزي</string>
+    <string name="settings_accent_crimson_desc">استبدال اللون السماوي بلون قرمزي دقيق</string>
+    <string name="settings_engine">محرك التنزيل</string>
+    <string name="settings_max_concurrent">أقصى عدد للتنزيلات المتزامنة</string>
+    <string name="settings_connections_per_file">الاتصالات لكل ملف (Range)</string>
+    <string name="settings_retry_count">عدد محاولات الإعادة</string>
+    <string name="settings_retry_delay">فاصل إعادة المحاولة (ثوانٍ)</string>
+    <string name="settings_buffer_size">حجم المخزن المؤقت (ك.ب)</string>
+    <string name="settings_bandwidth_limit">حد السرعة (ك.ب/ث، 0 = بلا حد)</string>
+    <string name="settings_wifi_only">التنزيل عبر واي فاي فقط</string>
+    <string name="settings_auto_resume">استئناف تلقائي للمهام المتقطعة</string>
+    <string name="settings_auto_categorize">تصنيف الملفات تلقائياً</string>
+    <string name="settings_notifications">إشعارات التنزيل</string>
+    <string name="settings_notification_grant">منح إذن الإشعارات</string>
+    <string name="settings_storage">التخزين</string>
+    <string name="settings_download_dir">مجلد التصدير والتخزين المخصص</string>
+    <string name="settings_default_dir">مجلد التطبيق الآمن (الافتراضي)</string>
+    <string name="settings_browser">المتصفح</string>
+    <string name="settings_homepage">الصفحة الرئيسية</string>
+    <string name="settings_search_engine">محرك البحث</string>
+    <string name="settings_cloud">تصدير Google Drive</string>
+    <string name="settings_drive_status">لم يتم إعداد OAuth</string>
+    <string name="settings_drive_desc">يتطلب الرفع المباشر إلى Drive إعداد معرّف عميل OAuth 2.0. يمكنك تصدير أي ملف فوراً عبر مشاركة أندرويد أو SAF.</string>
+    <string name="settings_security_note">يتم التحقق الصارم من شهادات HTTPS. جسور JavaScript معطلة في المتصفح المدمج.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_downloads">التنزيلات النشطة</string>
+    <string name="notif_channel_downloads_desc">تقدم التنزيل المباشر والسرعة وأزرار الإيقاف والاستئناف</string>
+    <string name="notif_channel_completed">التنزيلات المكتملة والتنبيهات</string>
+    <string name="notif_channel_completed_desc">إشعارات اكتمال التنزيلات أو فشلها</string>
+    <string name="notif_complete_title">اكتمل التنزيل</string>
+    <string name="notif_failed_title">فشل التنزيل</string>
+</resources>
